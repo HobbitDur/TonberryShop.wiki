@@ -12,7 +12,7 @@ The shop list is sorted, meaning that there is no offset, and the X<sub>eme</sub
 ## <a name="item_description"></a>Items description
 | Data size   | Description |
 | ----------- | ----------- |
-| 1 byte      | Item ID     |
+| 1 byte      | [Item ID](items_list)     |
 | 1 byte      | Rarity _<br/><br/> 0x00 - Rare <br/> 0xFF - Common_        |
 
 
