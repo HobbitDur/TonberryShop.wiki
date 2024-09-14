@@ -5,7 +5,7 @@ The shop list is sorted, meaning that there is no offset, and the X<sub>eme</sub
 ## Reference
 - [Items description](#item-description)
 - [Shop description](#shop-description)
-- [Shop.bin description](#shop.bin-description)
+- [Shop.bin description](#shopbin-description)
 - [Items list](#items)
 - [Shop name list](#shop-name)
 
