@@ -4,10 +4,10 @@ The shop list is sorted, meaning that there is no offset, and the X<sub>eme</sub
 
 ## Reference
 - [Items description](#item-description)
-- [Shop description](shop_description)
-- [Shop.bin description](shop_bin_description)
-- [Items list](items_list)
-- [Shop name list](shop_name_list)
+- [Shop description](#shop-description)
+- [Shop.bin description](#shop.bin-description)
+- [Items list](#items)
+- [Shop name list](#shop-name)
 
 ## Items description
 | Data size   | Description |
@@ -36,7 +36,7 @@ The shop list is sorted, meaning that there is no offset, and the X<sub>eme</sub
 | 2 bytes     | Items Description n°15    |
 | 2 bytes     | Items Description n°16    |
 
-## <a name="shop_bin_description">Shop.bin description
+## Shop.bin description
 | Data size   | Description |
 | ----------- | ----------- |
 | 32 bytes     | Shop Description n°1     |
@@ -60,7 +60,7 @@ The shop list is sorted, meaning that there is no offset, and the X<sub>eme</sub
 | 32 bytes     | Shop Description n°19    |
 | 32 bytes     | Shop Description n°20    |
 
-## <a name="item_list"></a>Items
+## Items
 | Item ID     | Description |
 | ----------- | ----------- |
 | 0x00 | Nothing |
@@ -263,7 +263,7 @@ The shop list is sorted, meaning that there is no offset, and the X<sub>eme</sub
 | 0xC5 | Occult Fan III |
 | 0xC6 | Occult Fan IV |
 
-## <a name="shop_name_list"></a>Shop name
+## Shop name
 | Shop ID     | Name |
 | ----------- | ----------- |
 | 0x00 | Timber Pet Shop |
