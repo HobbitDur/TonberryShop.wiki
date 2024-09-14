@@ -9,14 +9,14 @@ The shop list is sorted, meaning that there is no offset, and the X<sub>eme</sub
 - [Items list](items_list)
 - [Shop name list](shop_name_list)
 
-## <a name="item_description"></a>Items description:
+## <a name="item_description"></a>Items description
 | Data size   | Description |
 | ----------- | ----------- |
 | 1 byte      | Item ID     |
 | 1 byte      | Rarity _<br/><br/> 0x00 - Rare <br/> 0xFF - Common_        |
 
 
-## <a name="shop_description"></a>Shop description:
+## <a name="shop_description"></a>Shop description
 | Data size   | Description |
 | ----------- | ----------- |
 | 2 bytes     | Items Description n°1     |
