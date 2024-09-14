@@ -3,7 +3,7 @@ The file shop.bin is composed of 20 shops, each shop having 16 items. Each item 
 The shop list is sorted, meaning that there is no offset, and the X<sub>eme</sub> shop is hardlink to a specific shop.
 
 ## Reference
-- [Items description](#item-description)
+- [Items description](#items-description)
 - [Shop description](#shop-description)
 - [Shop.bin description](#shopbin-description)
 - [Items list](#items)
@@ -21,22 +21,22 @@ The shop list is sorted, meaning that there is no offset, and the X<sub>eme</sub
 [Top of page](#shopbin-doc)
 | Data size   | Description |
 | ----------- | ----------- |
-| 2 bytes     | [Items Description](#item-description) n°1     |
-| 2 bytes     | [Items Description](#item-description) n°2     |
-| 2 bytes     | [Items Description](#item-description) n°3     |
-| 2 bytes     | [Items Description](#item-description) n°4     |
-| 2 bytes     | [Items Description](#item-description) n°5     |
-| 2 bytes     | [Items Description](#item-description) n°6     |
-| 2 bytes     | [Items Description](#item-description) n°7     |
-| 2 bytes     | [Items Description](#item-description) n°8     |
-| 2 bytes     | [Items Description](#item-description) n°9     |
-| 2 bytes     | [Items Description](#item-description) n°10    |
-| 2 bytes     | [Items Description](#item-description) n°11    |
-| 2 bytes     | [Items Description](#item-description) n°12    |
-| 2 bytes     | [Items Description](#item-description) n°13    |
-| 2 bytes     | [Items Description](#item-description) n°14    |
-| 2 bytes     | [Items Description](#item-description) n°15    |
-| 2 bytes     | [Items Description](#item-description) n°16    |
+| 2 bytes     | [Items Description](#items-description) n°1     |
+| 2 bytes     | [Items Description](#items-description) n°2     |
+| 2 bytes     | [Items Description](#items-description) n°3     |
+| 2 bytes     | [Items Description](#items-description) n°4     |
+| 2 bytes     | [Items Description](#items-description) n°5     |
+| 2 bytes     | [Items Description](#items-description) n°6     |
+| 2 bytes     | [Items Description](#items-description) n°7     |
+| 2 bytes     | [Items Description](#items-description) n°8     |
+| 2 bytes     | [Items Description](#items-description) n°9     |
+| 2 bytes     | [Items Description](#items-description) n°10    |
+| 2 bytes     | [Items Description](#items-description) n°11    |
+| 2 bytes     | [Items Description](#items-description) n°12    |
+| 2 bytes     | [Items Description](#items-description) n°13    |
+| 2 bytes     | [Items Description](#items-description) n°14    |
+| 2 bytes     | [Items Description](#items-description) n°15    |
+| 2 bytes     | [Items Description](#items-description) n°16    |
 
 ## Shop.bin description
 [Top of page](#shopbin-doc)
