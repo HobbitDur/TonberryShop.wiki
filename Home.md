@@ -3,13 +3,13 @@ The file shop.bin is composed of 20 shops, each shop having 16 items. Each item 
 The shop list is sorted, meaning that there is no offset, and the X<sub>eme</sub> shop is hardlink to a specific shop.
 
 ## Reference
-- [Items description](item_description)
+- [Items description](item-description)
 - [Shop description](shop_description)
 - [Shop.bin description](shop_bin_description)
 - [Items list](items_list)
 - [Shop name list](shop_name_list)
 
-## <a name="item_description"></a>Items description
+## Items description
 | Data size   | Description |
 | ----------- | ----------- |
 | 1 byte      | [Item ID](items_list)     |
