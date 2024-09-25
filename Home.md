@@ -69,9 +69,9 @@ The shop list is sorted, meaning that there is no offset, and the X<sub>eme</sub
 | ----------- | ----------- |
 | 0x00 | Nothing |
 | 0x01 | Potion |
-| 0x02 | Potion& |
+| 0x02 | Potion+ |
 | 0x03 | Hi-Potion |
-| 0x04 | Hi-Potion& |
+| 0x04 | Hi-Potion+ |
 | 0x05 | X-Potion |
 | 0x06 | Mega-Potion |
 | 0x07 | Phoenix Down |
